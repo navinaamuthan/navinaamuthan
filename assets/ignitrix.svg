@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-label="IGNITRIX: Maya, a diagnostic agent, and Nash, an adversarial strategy agent, challenge each other's reasoning with context fetched through FI Money MCP; a collaboration engine produces the validated output.">
+  <style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#c9d1d9}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .mu{fill:#8b949e}
+    .ring{animation:ring 2.4s ease-in-out infinite}
+    @keyframes ring{0%,100%{stroke-opacity:.25}50%{stroke-opacity:1}}
+  </style>
+  <rect x="1" y="1" width="858" height="228" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <text class="t m mu" x="24" y="28" font-size="12">// IGNITRIX · two agents argue before you see an answer</text>
+
+  <!-- MCP -->
+  <rect x="350" y="44" width="160" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text class="t m" x="430" y="66" font-size="12" text-anchor="middle">FI Money MCP</text>
+  <path d="M380 78 Q 300 95 250 112" fill="none" stroke="#3d4566" stroke-dasharray="4 5"/>
+  <path d="M480 78 Q 560 95 610 112" fill="none" stroke="#3d4566" stroke-dasharray="4 5"/>
+
+  <!-- agents -->
+  <circle class="ring" cx="210" cy="135" r="30" fill="#0d1117" stroke="#58a6ff" stroke-width="6"/>
+  <circle cx="210" cy="135" r="30" fill="none" stroke="#58a6ff" stroke-width="2"/>
+  <text class="t" x="210" y="139" font-size="14" font-weight="600" text-anchor="middle">Maya</text>
+  <text class="t m mu" x="210" y="184" font-size="10" text-anchor="middle">diagnostic agent</text>
+
+  <circle class="ring" style="animation-delay:1.2s" cx="650" cy="135" r="30" fill="#0d1117" stroke="#ff7b72" stroke-width="6"/>
+  <circle cx="650" cy="135" r="30" fill="none" stroke="#ff7b72" stroke-width="2"/>
+  <text class="t" x="650" y="139" font-size="14" font-weight="600" text-anchor="middle">Nash</text>
+  <text class="t m mu" x="650" y="184" font-size="10" text-anchor="middle">adversarial strategy agent</text>
+
+  <path id="a2b" d="M244 125 Q 430 85 616 125" fill="none" stroke="#21262d" stroke-width="2"/>
+  <path id="b2a" d="M616 145 Q 430 185 244 145" fill="none" stroke="#21262d" stroke-width="2"/>
+
+  <!-- messages -->
+  <g>
+    <rect x="-34" y="-11" width="68" height="22" rx="11" fill="#1f6feb"/>
+    <text class="t m" x="0" y="4" font-size="10" text-anchor="middle" fill="#fff">claim</text>
+    <animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.45;1" calcMode="linear"><mpath href="#a2b"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.4;.46;1" dur="4s" repeatCount="indefinite"/>
+  </g>
+  <g opacity="0">
+    <rect x="-40" y="-11" width="80" height="22" rx="11" fill="#da3633"/>
+    <text class="t m" x="0" y="4" font-size="10" text-anchor="middle" fill="#fff">challenge</text>
+    <animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.5;.95;1" calcMode="linear"><mpath href="#b2a"/></animateMotion>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.55;.9;.96" dur="4s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- engine and output -->
+  <text class="t m" x="430" y="140" font-size="11" text-anchor="middle" fill="#d2a8ff">collaboration engine</text>
+  <path d="M430 150 L 430 188" stroke="#8b7bff" stroke-width="1.6" marker-end="url(#ah)"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8b7bff"/></marker></defs>
+  <rect x="352" y="192" width="156" height="26" rx="13" fill="#238636"/>
+  <text class="t" x="430" y="209" font-size="12" text-anchor="middle" fill="#fff">✓ validated output
+    <animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/></text>
+  <text class="t m mu" x="836" y="216" font-size="10" text-anchor="end">built in 48h · top 0.5% of 50,000+</text>
+</svg>

@@ -32,6 +32,8 @@ I sit where AI engineering, product delivery and responsible AI meet. In the sam
 
 </details>
 
+<img src="./assets/impact.svg" width="100%" alt="Impact: ML model efficiency +80% at E2open; CSAT 3.2 to 4.6 at iQube; 0.99 retrieval recall on AIEF; top 0.5% of 50,000+ at the Google Cloud Agentic AI Hackathon." />
+
 ---
 
 ## What I Have Built
@@ -53,11 +55,10 @@ An ontology-backed knowledge graph and LLM pipeline that checks a free-text desc
 
 </details>
 
-### More builds
+### IGNITRIX: two agents argue before you see an answer
+<sub>Grand Finalist, Google Cloud Agentic AI Hackathon · top 0.5% of 50,000+ · built in 48 hours</sub>
 
-<details>
-<summary><b>IGNITRIX</b> · dual-agent adversarial financial AI · <i>Grand Finalist, Google Cloud Agentic AI Hackathon, top 0.5% of 50,000+</i></summary>
-<br>
+<img src="./assets/ignitrix.svg" width="100%" alt="IGNITRIX: Maya, a diagnostic agent, and Nash, an adversarial strategy agent, challenge each other's reasoning with context from FI Money MCP; a collaboration engine produces the validated output." />
 
 Two adversarial AI agents (Maya and Nash) challenge each other's financial reasoning before producing a validated output. FI Money MCP acts as a structured retrieval layer, so each agent fetches only the context it needs instead of ingesting full data dumps. Built end to end in 48 hours.
 
@@ -66,7 +67,7 @@ Two adversarial AI agents (Maya and Nash) challenge each other's financial reaso
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 
-</details>
+### More builds
 
 <details>
 <summary><b>AuditAI</b> · bias and risk detection for credit models</summary>
@@ -103,7 +104,13 @@ Streamlit app for exploring zero-, one- and few-shot prompting with LLMs, with r
 
 ---
 
-## Experience Highlights
+## Experience
+
+<img src="./assets/timeline.svg" width="100%" alt="Career timeline 2020 to 2026: BE at Anna University; Product Manager for AI/ML at iQube; Omdena, Samsung R&D and IIT Madras research roles; White House India; E2open; MSc at Trinity College Dublin; LEWAP and RetailCache project leads. Grand Finalist at Smart India Hackathon 2022 and Google Cloud Agentic AI Hackathon 2025." />
+
+<details>
+<summary><b>Roles and impact, in detail</b></summary>
+<br>
 
 | Role | Company | Impact |
 |---|---|---|
@@ -115,6 +122,9 @@ Streamlit app for exploring zero-, one- and few-shot prompting with LLMs, with r
 | Generative AI & Data Research Intern | Samsung R&D Institute India | Production algorithm performance +65% on a generative AI chatbot |
 | Research Intern | IIT Madras | 92% predictive accuracy on 500+ records (Random Forest, XGBoost) |
 | ML Lead | Omdena Lublin Chapter | Conversational AI shipped to 500+ users |
+
+
+</details>
 
 ---
 
