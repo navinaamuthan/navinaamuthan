@@ -1,10 +1,20 @@
-# Navina Ganapathy Amuthan
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:6A5ACD,100:FF6B6B&height=190&section=header&text=Navina%20Ganapathy%20Amuthan&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=AI%20Product%20and%20Implementation%20%C2%B7%20Dublin&descAlignY=58&descSize=18&animation=fadeIn" alt="Navina Ganapathy Amuthan, AI Product and Implementation, Dublin" width="100%" />
+</p>
 
-**AI Product & Implementation | MSc Computer Science (Intelligent Systems), Trinity College Dublin, Distinction**
+<p align="center">
+  <a href="https://navinaamuthan.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=6A5ACD&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+that+cites+its+sources.;MSc+Intelligent+Systems%2C+Trinity+College+Dublin+(Distinction);AIEF%3A+grounded+AI+governance+assessment;Grand+Finalist%2C+Google+Cloud+Agentic+AI+Hackathon;4+AI+products+shipped+to+10%2C000%2B+users" alt="I build AI that cites its sources. MSc Intelligent Systems, Trinity College Dublin, Distinction." />
+  </a>
+</p>
+
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=flat&logo=safari&logoColor=white)](https://navinaamuthan.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navinagamuthan/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:navinagamuthan@gmail.com)
+
+</div>
 
 ---
 
@@ -168,3 +178,5 @@ Outside the code, I write about intersectional psychology, the social effects of
 [![Portfolio](https://img.shields.io/badge/See_my_work-FF6B6B?style=flat&logo=safari&logoColor=white)](https://navinaamuthan.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navinagamuthan/)
 [![Email](https://img.shields.io/badge/Get_In_Touch-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:navinagamuthan@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:6A5ACD,100:0A66C2&height=110&section=footer" alt="" width="100%" />
