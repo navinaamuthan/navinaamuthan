@@ -4,82 +4,102 @@
 
 <p align="center">
   <a href="https://navinaamuthan.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=6A5ACD&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+that+cites+its+sources.;MSc+Intelligent+Systems%2C+Trinity+College+Dublin+(Distinction);AIEF%3A+grounded+AI+governance+assessment;Grand+Finalist%2C+Google+Cloud+Agentic+AI+Hackathon;4+AI+products+shipped+to+10%2C000%2B+users" alt="I build AI that cites its sources. MSc Intelligent Systems, Trinity College Dublin, Distinction." />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B7BFF&center=true&vCenter=true&width=760&height=44&lines=I+build+AI+that+cites+its+sources.;MSc%2C+Trinity+College+Dublin+%C2%B7+Distinction;AIEF%3A+grounded+AI+governance+assessment;Grand+Finalist+%C2%B7+Google+Cloud+Agentic+AI+Hackathon" alt="I build AI that cites its sources. MSc, Trinity College Dublin, Distinction." />
   </a>
 </p>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=flat&logo=safari&logoColor=white)](https://navinaamuthan.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navinagamuthan/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:navinagamuthan@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=safari&logoColor=white)](https://navinaamuthan.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navinagamuthan/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:navinagamuthan@gmail.com)
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami. Navina Ganapathy Amuthan, AI product and implementation, Dublin. MSc Computer Science (Intelligent Systems), Trinity College Dublin, Distinction. Shipped AIEF, IGNITRIX, AuditAI, Ready72 and Few-Shot Explorer. Focus: AI that cites its sources." />
+</p>
 
-## Who I Am
+<details>
+<summary><b>The longer version</b></summary>
+<br>
 
 I build AI systems, ship products to real users, and think hard about whether they actually work, technically and for people.
 
-I hold an **MSc in Computer Science (Intelligent Systems)** from **Trinity College Dublin** with Distinction. My dissertation, **AIEF**, is a working framework that assesses AI systems against the EU AI Act and three other governance frameworks, with every finding traced to a cited source. Before Trinity I was a **Product Engineer, Implementation** at **E2open**, delivering enterprise supply-chain SaaS for 3 Fortune 500 customers across 120+ countries, and a **Product Manager for AI/ML** at **iQube**, where I ran the roadmap for 4 AI products used by 10,000+ people.
+I hold an **MSc in Computer Science (Intelligent Systems)** from **Trinity College Dublin** with Distinction. My dissertation, **AIEF**, is a working framework that assesses AI systems against the EU AI Act and three other governance frameworks, with every finding traced to a cited source. Before Trinity I was a **Product Engineer, Implementation** at **E2open**, delivering enterprise supply-chain SaaS for 3 Fortune 500 customers across 120+ countries, and a **Product Manager for AI/ML** at **iQube**, where I ran the roadmap for 4 AI products.
 
-I sit where AI engineering, product delivery and responsible AI meet. In the same week I can write Python and SQL, build an agentic prototype, and check a system against the EU AI Act.
+I sit where AI engineering, product delivery and responsible AI meet. In the same week I can write Python and SQL, build an agentic prototype, and check a system against the EU AI Act. Based in **Dublin, Ireland**.
 
-Based in **Dublin, Ireland**.
+</details>
 
 ---
 
 ## What I Have Built
 
-### AIEF: AI Governance and Ethics Assessment Framework (MSc dissertation)
-[![Repo](https://img.shields.io/badge/GitHub-ai--ethics--framework--tool-181717?style=flat&logo=github)](https://github.com/navinaamuthan/ai-ethics-framework-tool)
+### AIEF: AI governance assessment that cites its sources
+<sub>MSc dissertation · research prototype · supervised by Dave Lewis</sub>
+
+<img src="./assets/aief-graph.svg" width="100%" alt="AIEF pipeline: a free-text AI system description goes through an OWL knowledge graph queried with SPARQL, checked against the EU AI Act, TCD REAMS, Horizon Europe and ACM/NeurIPS, mapped to the EU Charter of Fundamental Rights, and returns findings with cited sources. 0.99 retrieval recall." />
+
+[![Repo](https://img.shields.io/badge/Code-ai--ethics--framework--tool-181717?style=flat&logo=github)](https://github.com/navinaamuthan/ai-ethics-framework-tool)
 [![Demo](https://img.shields.io/badge/Live_demo-aief.vercel.app-000000?style=flat&logo=vercel)](https://aief.vercel.app)
 [![Ontology](https://img.shields.io/badge/Ontology-w3id.org%2Faief-4B8BBE?style=flat)](https://w3id.org/aief/)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![OWL / SPARQL](https://img.shields.io/badge/OWL_%2F_SPARQL-6A5ACD?style=flat)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-An ontology-backed knowledge graph and LLM pipeline that checks a free-text description of an AI system against four frameworks at once: the EU AI Act, TCD REAMS, Horizon Europe Ethics by Design and ACM/NeurIPS, mapped to the EU Charter of Fundamental Rights. Retrieval is keyword SPARQL over the graph, reaching **0.99 retrieval recall** on Llama 3.1 8B and Llama 3.3 70B. With the graph removed, the model produced no real citations and invented incidents, which is the point of grounding it. Research prototype, supervised by Dave Lewis.
+<details>
+<summary>How it works</summary>
+<br>
 
----
+An ontology-backed knowledge graph and LLM pipeline that checks a free-text description of an AI system against four frameworks at once, mapped to the EU Charter of Fundamental Rights. Retrieval is keyword SPARQL over the graph, reaching **0.99 retrieval recall** on Llama 3.1 8B and Llama 3.3 70B. With the graph removed, the model produced no real citations and invented incidents, which is the point of grounding it.
 
-### IGNITRIX: Dual-Agent Adversarial Financial AI
-[![Repo](https://img.shields.io/badge/GitHub-ignitrix-181717?style=flat&logo=github)](https://github.com/navinaamuthan/ignitrix-financial-dual-agent-ai)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+</details>
+
+### More builds
+
+<details>
+<summary><b>IGNITRIX</b> · dual-agent adversarial financial AI · <i>Grand Finalist, Google Cloud Agentic AI Hackathon, top 0.5% of 50,000+</i></summary>
+<br>
+
+Two adversarial AI agents (Maya and Nash) challenge each other's financial reasoning before producing a validated output. FI Money MCP acts as a structured retrieval layer, so each agent fetches only the context it needs instead of ingesting full data dumps. Built end to end in 48 hours.
+
+[![Repo](https://img.shields.io/badge/Code-ignitrix-181717?style=flat&logo=github)](https://github.com/navinaamuthan/ignitrix-financial-dual-agent-ai)
 ![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat&logo=google&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 
-> Grand Finalist, Google Cloud Agentic AI Hackathon: top 0.5% of 50,000+ participants
+</details>
 
-Two adversarial AI agents (Maya and Nash) challenge each other's financial reasoning before producing a validated output. FI Money MCP acts as a structured retrieval layer, so each agent fetches only the context it needs instead of ingesting full data dumps. Built end to end in 48 hours.
-
----
-
-### AuditAI: Bias and Risk Detection for Credit Models
-[![Repo](https://img.shields.io/badge/GitHub-audit--ai-181717?style=flat&logo=github)](https://github.com/navinaamuthan/audit-ai)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+<details>
+<summary><b>AuditAI</b> · bias and risk detection for credit models</summary>
+<br>
 
 Audits a credit-risk model on the German Credit dataset for fairness across protected attributes (statistical parity, disparate impact, equal opportunity), classifies it under the EU AI Act risk tiers, and generates a structured audit report with an LLM, shown in an interactive dashboard.
 
----
+[![Repo](https://img.shields.io/badge/Code-audit--ai-181717?style=flat&logo=github)](https://github.com/navinaamuthan/audit-ai)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-### Ready72: Power-Outage Resilience Planner
+</details>
+
+<details>
+<summary><b>Ready72</b> · power-outage resilience planner · <i>Build for Ireland hackathon</i></summary>
+<br>
+
+Built with OpenAI x Give(a)Go x Dogpatch Labs in a team of four. Turns the government's emergency booklet into a cited, household-specific plan. I built the AI planner and the grounding verifier, handled integration and led the pitch; the verifier caught planted faults in adversarial testing.
+
 [![Demo](https://img.shields.io/badge/Live_demo-ready72-000000?style=flat&logo=vercel)](https://ready72-five.vercel.app)
 
-Built at the Build for Ireland hackathon (OpenAI x Give(a)Go x Dogpatch Labs) in a team of four. Turns the government's emergency booklet into a cited, household-specific plan. I built the AI planner and the grounding verifier, handled integration and led the pitch; the verifier caught planted faults in adversarial testing.
+</details>
 
----
+<details>
+<summary><b>Few-Shot Learning Explorer</b> · interactive prompting lab</summary>
+<br>
 
-### Few-Shot Learning Explorer
-[![Repo](https://img.shields.io/badge/GitHub-few--shot--llms-181717?style=flat&logo=github)](https://github.com/navinaamuthan/Few_Shot_Learning_with_LLM-s)
+Streamlit app for exploring zero-, one- and few-shot prompting with LLMs, with real-time prompt construction, performance analysis, and token and cost tracking.
+
+[![Repo](https://img.shields.io/badge/Code-few--shot--llms-181717?style=flat&logo=github)](https://github.com/navinaamuthan/Few_Shot_Learning_with_LLM-s)
 [![App](https://img.shields.io/badge/Streamlit_app-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://fewshotlearningwithllms.streamlit.app/)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-Interactive Streamlit app for exploring zero-, one- and few-shot prompting with LLMs, with real-time prompt construction, performance analysis, and token and cost tracking.
+</details>
 
 ---
 
@@ -100,43 +120,28 @@ Interactive Streamlit app for exploring zero-, one- and few-shot prompting with 
 
 ## Tech Stack
 
-### AI & ML
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat)
-![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat&logo=google&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,cs,dotnet,sklearn,aws,azure,gcp,firebase,docker,git&perline=15" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, C#, .NET, scikit-learn, AWS, Azure, Google Cloud, Firebase, Docker, Git" />
+</p>
 
-### Data & Analytics
+<div align="center">
+
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-### Engineering & Cloud
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#/.NET](https://img.shields.io/badge/C%23_%2F_.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-### Delivery & Governance
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat&logo=google&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat&logo=servicenow&logoColor=white)
 ![EU AI Act](https://img.shields.io/badge/EU_AI_Act-003399?style=flat)
 ![GDPR](https://img.shields.io/badge/GDPR_Certified-0A66C2?style=flat)
+
+</div>
 
 ---
 
@@ -154,13 +159,17 @@ Interactive Streamlit app for exploring zero-, one- and few-shot prompting with 
 
 ---
 
-## Certifications
+<details>
+<summary><b>Certifications</b></summary>
+<br>
 
 ![GDPR](https://img.shields.io/badge/GDPR_Compliance-LinkedIn_Learning_2026-0A66C2?style=flat&logo=linkedin&logoColor=white)
 ![Microsoft](https://img.shields.io/badge/MTA_Python_98--381-Microsoft-0078D4?style=flat&logo=microsoft&logoColor=white)
 ![IBM](https://img.shields.io/badge/Python_for_Data_Science-IBM-054ADA?style=flat&logo=ibm&logoColor=white)
 ![IBM](https://img.shields.io/badge/Deep_Learning_Fundamentals-IBM-054ADA?style=flat&logo=ibm&logoColor=white)
 ![UC San Diego](https://img.shields.io/badge/ML_with_Big_Data-UC_San_Diego-003A70?style=flat)
+
+</details>
 
 ---
 
